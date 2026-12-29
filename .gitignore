@@ -1,0 +1,13 @@
+# 构建产物
+build/
+dist/
+__pycache__/
+*.pyc
+
+# 运行日志
+*.log
+error.log
+verify_result.txt
+
+# 打包临时
+*.spec.bak
