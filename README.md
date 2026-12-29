@@ -31,7 +31,7 @@
 | `tools/build_ct.py` | CE 表生成脚本（可复现构建） |
 | `tools/verify*.py`、`tools/il_dump.py`、`tools/layout_scan.py` | 静态取证脚本（IL / 布局 / 版本） |
 | `docs/审查报告.md` | 原表深度审查与重构报告（含内嵌 Lua 安全审计） |
-| Release | `极简塔防修改器.exe`（单文件，免安装） |
+| Release | [`MTD-Trainer.exe`](https://github.com/Antidote-k/mtd-trainer/releases/latest)（即 `极简塔防修改器.exe`，单文件免安装） |
 
 ## 定位原理（v1.2.22 实测）
 
